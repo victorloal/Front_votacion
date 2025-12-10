@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+
+@theme {
+    /*GREEN*/
+    --color-udenar-green-50: #edfff4; 
+    --color-udenar-green-100: #d6ffe7;
+    --color-udenar-green-200: #afffd0;
+    --color-udenar-green-300: #71ffae;
+    --color-udenar-green-400: #2dfb83;
+    --color-udenar-green-500: #02e562;
+    --color-udenar-green-600: #00bf4d;
+    --color-udenar-green: #009640;
+
+    /*BLACK*/
+    
+    --color-udenar-black-50: #f6f6f5;
+    --color-udenar-black-100: #e7e7e6;
+    --color-udenar-black-200: #d1d1d0;
+    --color-udenar-black-300: #b1b0af;
+    --color-udenar-black-400: #898887;
+    --color-udenar-black-500: #6e6d6c;
+    --color-udenar-black-600: #5e5d5c;
+    --color-udenar-black-700: #50504e;
+    --color-udenar-black-800: #464644;
+    --color-udenar-black: #3c3c3b;
+
+    /*YELLOW*/
+    --color-udenar-yellow-50: #fffeea;
+    --color-udenar-yellow-100: #fffbc5;
+    --color-udenar-yellow-200: #fff785;
+    --color-udenar-yellow-300: #ffec46;
+    --color-udenar-yellow-400: #ffdd1b;
+    --color-udenar-yellow: #fbba00;
+
+    /*RED*/
+    --color-udenar-red-50: #fff0f1;
+    --color-udenar-red-100: #ffdee0;
+    --color-udenar-red-200: #ffc3c7;
+    --color-udenar-red-300: #ff999f;
+    --color-udenar-red-400: #ff5e67;
+    --color-udenar-red-500: #ff2b37;
+    --color-udenar-red-600: #f60c1a;
+    --color-udenar-red: #e30613;
+}

@@ -1,0 +1,28 @@
+src/
+│── assets/            # imágenes, iconos, fuentes
+│── components/        # componentes reutilizables
+│   ├── ui/            # botones, modales, cards
+│   └── layout/        # navbar, sidebar, footer
+│
+│── pages/             # cada página de la app
+│   ├── Home.jsx
+│   ├── Login.jsx
+│   └── Dashboard.jsx
+│
+│── features/          # módulos completos (opcional, recomendado)
+│   ├── auth/          # login, registro, etc
+│   ├── user/
+│   └── votes/
+│
+│── hooks/             # hooks personalizados
+│── context/           # contextos globales (auth, theme, etc)
+│── services/          # conexión con APIs
+│   ├── api.js
+│   └── userService.js
+│
+│── router/            # todas las rutas centralizadas
+│   └── AppRouter.jsx
+│
+│── utils/             # funciones pequeñas reutilizables
+│── App.jsx
+└── main.jsx
